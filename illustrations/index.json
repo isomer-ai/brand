@@ -6,6 +6,10 @@
     "path": "client/src/assets",
     "commit": "b4e003d"
   },
+  "usage": {
+    "site": "https://isomer.ai",
+    "pages_scanned": 46
+  },
   "synced": "2026-10-22",
   "groups": [
     {
@@ -48,9 +52,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "not-found"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/404.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/404.svg"
@@ -90,10 +92,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "platform/agentic-process-automation",
-        "products"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/agentic-process-hero.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/agentic-process-hero.svg"
@@ -105,9 +104,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "careers"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/agentic-task-automation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/agentic-task-automation.svg"
@@ -119,7 +116,10 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "home",
+        "solutions"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -133,9 +133,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/invoice-validation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/audit-learning.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/audit-learning.svg"
@@ -147,7 +145,9 @@
       "width": 80,
       "height": 80,
       "size_class": "Small \u00b7 80",
-      "used_on": [],
+      "used_on": [
+        "actions"
+      ],
       "dark_preview": false,
       "path": "svg/audit-trail.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/audit-trail.svg"
@@ -159,10 +159,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/fnol-intake",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/automated-execution.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/automated-execution.svg"
@@ -174,9 +171,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/invoice-validation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/automated-routine-checks.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/automated-routine-checks.svg"
@@ -188,9 +183,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "careers"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/automating-claims-workflows.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/automating-claims-workflows.svg"
@@ -202,7 +195,10 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "cross-claim-patterns",
+        "deadline-risk"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -216,11 +212,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/benefit-calculation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/benefit-calculation.svg"
@@ -232,10 +224,7 @@
       "width": 80,
       "height": 80,
       "size_class": "Small \u00b7 80",
-      "used_on": [
-        "sovereign",
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/build-maintenance.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/build-maintenance.svg"
@@ -247,10 +236,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "careers",
-        "careers/job-detail"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/career-cta.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/career-cta.svg"
@@ -276,7 +262,11 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "events",
+        "products",
+        "signals"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -290,7 +280,14 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "careers",
+        "cross-claim-patterns",
+        "graph",
+        "papers",
+        "products",
+        "signal-library"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -304,11 +301,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/claim-history-analysis.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/claim-history-analysis.svg"
@@ -334,7 +327,13 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "home",
+        "solutions",
+        "subrogation",
+        "workers-comp"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -348,7 +347,10 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "impact"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -362,7 +364,11 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "papers",
+        "signal-library"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -376,11 +382,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/coverage-verification.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/coverage-verification.svg"
@@ -392,7 +394,12 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "cross-claim-patterns",
+        "graph",
+        "home",
+        "solutions"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -406,9 +413,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "careers"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/data-driven-insights.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/data-driven-insights.svg"
@@ -420,11 +425,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/data-reconciliation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/data-reconciliation.svg"
@@ -450,7 +451,13 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "blog",
+        "deadline-risk",
+        "events",
+        "workers-comp"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -464,7 +471,15 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "careers",
+        "graph",
+        "papers",
+        "pre-suit-litigation",
+        "signal-library",
+        "trust"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -478,9 +493,7 @@
       "width": 80,
       "height": 80,
       "size_class": "Small \u00b7 80",
-      "used_on": [
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/dedicated-specialists.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/dedicated-specialists.svg"
@@ -506,9 +519,7 @@
       "width": 80,
       "height": 80,
       "size_class": "Small \u00b7 80",
-      "used_on": [
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/direct-communication.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/direct-communication.svg"
@@ -520,9 +531,7 @@
       "width": 241,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/early-intervention.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/early-intervention.svg"
@@ -534,7 +543,10 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "pre-suit-litigation",
+        "workers-comp"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -562,9 +574,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/invoice-validation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/evidence-cross-check.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/evidence-cross-check.svg"
@@ -576,7 +586,14 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "blog",
+        "events",
+        "legal-invoice-review",
+        "papers",
+        "signals"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -590,9 +607,7 @@
       "width": 240,
       "height": 242,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/exposure-prevention.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/exposure-prevention.svg"
@@ -604,10 +619,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/fnol-intake",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/extraction-validation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/extraction-validation.svg"
@@ -619,12 +631,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "platform",
-        "products",
-        "solutions/fnol-intake",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/fail-safe-exception-handling.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/fail-safe-exception-handling.svg"
@@ -636,9 +643,7 @@
       "width": 241,
       "height": 241,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/financial-leakage-icon.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/financial-leakage-icon.svg"
@@ -678,10 +683,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "platform/agentic-process-automation",
-        "solutions/invoice-validation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/getting-started.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/getting-started.svg"
@@ -693,7 +695,17 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "cross-claim-patterns",
+        "deadline-risk",
+        "events",
+        "papers",
+        "pre-suit-litigation",
+        "products",
+        "signals",
+        "support"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -707,9 +719,7 @@
       "width": 162,
       "height": 162,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/hidden-escalation-signal-icon.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/hidden-escalation-signal-icon.svg"
@@ -721,7 +731,23 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "about",
+        "blog",
+        "blog-do-we-need-a-pfnol-your-claims-workflow-assumes-a-normal-week",
+        "blog-fnol-is-not-day-1",
+        "blog-isomer-brings-sovereign-claims-ai-to-the-microsoft-azure-marketplace",
+        "blog-loss-ratio-decided-in-the-inbox",
+        "blog-signals-are-real-and-the-value-isn-t-where-we-expected-isomer-s-1h-progress",
+        "blog-the-ai-your-vendor-runs-is-still-your-responsibility",
+        "blog-the-most-expensive-variable-in-claims-is-time",
+        "blog-two-adjusters-same-email-different-claim-outcomes",
+        "blog-what-explainable-actually-means-in-claims",
+        "deployment",
+        "graph",
+        "papers",
+        "support"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -735,10 +761,7 @@
       "width": 242,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home",
-        "platform"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/inbox-labelling.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/inbox-labelling.svg"
@@ -762,9 +785,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "careers"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/intelligent-underwriting-assistance.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/intelligent-underwriting-assistance.svg"
@@ -776,9 +797,7 @@
       "width": 240,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "platform/agentic-process-automation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/isomer-approach-1.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/isomer-approach-1.svg"
@@ -790,10 +809,7 @@
       "width": 240,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "platform/agentic-process-automation",
-        "sovereign"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/isomer-approach-2.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/isomer-approach-2.svg"
@@ -805,9 +821,7 @@
       "width": 240,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "platform/agentic-process-automation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/isomer-approach-3.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/isomer-approach-3.svg"
@@ -819,10 +833,7 @@
       "width": 165,
       "height": 164,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "home",
-        "products"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/isomer-is-different.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/isomer-is-different.svg"
@@ -834,9 +845,7 @@
       "width": 163,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/invoice-validation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/leakage-manual-risk.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/leakage-manual-risk.svg"
@@ -862,7 +871,10 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "home",
+        "solutions"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -904,10 +916,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/fnol-intake",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/manual-bottleneck.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/manual-bottleneck.svg"
@@ -919,11 +928,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/manual-interpretation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/manual-interpretation.svg"
@@ -949,11 +954,7 @@
       "width": 162,
       "height": 162,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "home",
-        "solutions/fnol-intake",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/missed-obligations-icon.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/missed-obligations-icon.svg"
@@ -965,7 +966,12 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "blog",
+        "fnol-intake",
+        "solutions"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -979,9 +985,7 @@
       "width": 80,
       "height": 80,
       "size_class": "Small \u00b7 80",
-      "used_on": [
-        "sovereign"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/no-ai-training.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/no-ai-training.svg"
@@ -993,10 +997,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "home",
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/not-another-workflow-automation-icon.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/not-another-workflow-automation-icon.svg"
@@ -1008,7 +1009,16 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "actions",
+        "careers",
+        "careers/customer-success-engineer",
+        "careers/lead-ui-ux-designer",
+        "careers/principal-product-manager",
+        "careers/sr-full-stack-engineer",
+        "papers",
+        "signals"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1022,13 +1032,7 @@
       "width": 242,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home",
-        "platform",
-        "products",
-        "sovereign",
-        "trust"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/operational-assurance.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/operational-assurance.svg"
@@ -1054,11 +1058,7 @@
       "width": 320,
       "height": 320,
       "size_class": "Band \u00b7 320",
-      "used_on": [
-        "home",
-        "platform",
-        "products"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/prefooter.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/prefooter.svg"
@@ -1070,7 +1070,11 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "home",
+        "reserve-accuracy",
+        "solutions"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1084,9 +1088,7 @@
       "width": 242,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/response-automation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/response-automation.svg"
@@ -1110,11 +1112,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "careers",
-        "products",
-        "sovereign"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/seamless-compliance-reporting.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/seamless-compliance-reporting.svg"
@@ -1126,7 +1124,13 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "careers",
+        "papers",
+        "reserve-accuracy",
+        "signal-library"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1140,9 +1144,7 @@
       "width": 240,
       "height": 240,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/signal-not-noise.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/signal-not-noise.svg"
@@ -1154,14 +1156,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "solutions/fnol-intake",
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review",
-        "solutions/signals",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/signals-clock.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/signals-clock.svg"
@@ -1174,8 +1169,8 @@
       "height": 80,
       "size_class": "Small \u00b7 80",
       "used_on": [
-        "platform",
-        "products",
+        "deployment",
+        "graph",
         "sovereign",
         "trust"
       ],
@@ -1190,9 +1185,7 @@
       "width": 240,
       "height": 242,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/smart-notification.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/smart-notification.svg"
@@ -1204,11 +1197,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "platform",
-        "solutions/invoice-validation",
-        "sovereign"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/smart-triage.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/smart-triage.svg"
@@ -1221,8 +1210,7 @@
       "height": 82,
       "size_class": "Small \u00b7 80",
       "used_on": [
-        "platform",
-        "products",
+        "sovereign",
         "trust"
       ],
       "dark_preview": false,
@@ -1250,9 +1238,7 @@
       "width": 480,
       "height": 480,
       "size_class": "Hero \u00b7 480",
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/solutions-hero.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/solutions-hero.svg"
@@ -1264,9 +1250,7 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/solutions-signals-cases.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/solutions-signals-cases.svg"
@@ -1278,7 +1262,17 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "blog-everyones-talking-about-jev-heres-what-actually-worked-for-us",
+        "blog-the-most-expensive-variable-in-claims-is-time",
+        "deployment",
+        "events",
+        "graph",
+        "papers",
+        "sovereign",
+        "trust"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1306,7 +1300,21 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "blog",
+        "blog-do-we-need-a-pfnol-your-claims-workflow-assumes-a-normal-week",
+        "blog-everyones-talking-about-jev-heres-what-actually-worked-for-us",
+        "blog-fnol-is-not-day-1",
+        "blog-isomer-brings-sovereign-claims-ai-to-the-microsoft-azure-marketplace",
+        "blog-loss-ratio-decided-in-the-inbox",
+        "blog-signals-are-real-and-the-value-isn-t-where-we-expected-isomer-s-1h-progress",
+        "blog-the-ai-your-vendor-runs-is-still-your-responsibility",
+        "blog-two-adjusters-same-email-different-claim-outcomes",
+        "blog-what-explainable-actually-means-in-claims",
+        "home",
+        "solutions",
+        "subrogation"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1320,7 +1328,17 @@
       "width": 160,
       "height": 160,
       "size_class": "Card \u00b7 160",
-      "used_on": [],
+      "used_on": [
+        "deadline-risk",
+        "home",
+        "impact",
+        "pre-suit-litigation",
+        "products",
+        "reserve-accuracy",
+        "signals",
+        "solutions",
+        "workers-comp"
+      ],
       "new": true,
       "generated_by": "Claude (Anthropic AI)",
       "dark_preview": false,
@@ -1348,9 +1366,7 @@
       "width": 241,
       "height": 242,
       "size_class": "Feature \u00b7 240",
-      "used_on": [
-        "home"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "svg/workflow-triggers.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/workflow-triggers.svg"
@@ -1362,9 +1378,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/complex-and-emerging.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/complex-and-emerging.svg"
@@ -1376,9 +1390,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/compliance.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/compliance.svg"
@@ -1390,9 +1402,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/financial-and-coverage.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/financial-and-coverage.svg"
@@ -1404,10 +1414,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "platform/agentic-process-automation",
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/fraud-and-abuse.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/fraud-and-abuse.svg"
@@ -1419,9 +1426,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "platform/agentic-process-automation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/invoice-validation.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/invoice-validation.svg"
@@ -1433,9 +1438,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/legal-bad-faith.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/legal-bad-faith.svg"
@@ -1447,9 +1450,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "solutions/signals"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/medical-and-injury.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/medical-and-injury.svg"
@@ -1461,9 +1462,7 @@
       "width": 24,
       "height": 24,
       "size_class": null,
-      "used_on": [
-        "platform/agentic-process-automation"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "icons/policy-coverage.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/icons/policy-coverage.svg"
@@ -1475,18 +1474,7 @@
       "width": 216,
       "height": 348,
       "size_class": null,
-      "used_on": [
-        "about",
-        "careers",
-        "home",
-        "ias-2026",
-        "platform",
-        "products",
-        "solutions",
-        "sovereign",
-        "support",
-        "trust"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/left-cross-pattern-1.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/left-cross-pattern-1.svg"
@@ -1498,20 +1486,7 @@
       "width": 239,
       "height": 222,
       "size_class": null,
-      "used_on": [
-        "careers",
-        "home",
-        "platform",
-        "platform/agentic-process-automation",
-        "products",
-        "solutions/fnol-intake",
-        "solutions/invoice-validation",
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review",
-        "solutions/workers-comp-intake",
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/left-cross-pattern-2.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/left-cross-pattern-2.svg"
@@ -1523,9 +1498,7 @@
       "width": 256,
       "height": 569,
       "size_class": null,
-      "used_on": [
-        "solutions"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/left-cross-pattern-3.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/left-cross-pattern-3.svg"
@@ -1537,23 +1510,7 @@
       "width": 247,
       "height": 512,
       "size_class": null,
-      "used_on": [
-        "about",
-        "careers",
-        "home",
-        "ias-2026",
-        "platform",
-        "products",
-        "solutions/fnol-intake",
-        "solutions/invoice-validation",
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review",
-        "solutions/workers-comp-intake",
-        "sovereign",
-        "support",
-        "trust"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/right-cross-pattern-1.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/right-cross-pattern-1.svg"
@@ -1565,13 +1522,7 @@
       "width": 247,
       "height": 222,
       "size_class": null,
-      "used_on": [
-        "careers",
-        "home",
-        "platform",
-        "products",
-        "support"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/right-cross-pattern-2.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/right-cross-pattern-2.svg"
@@ -1583,16 +1534,7 @@
       "width": 250,
       "height": 727,
       "size_class": null,
-      "used_on": [
-        "platform/agentic-process-automation",
-        "solutions",
-        "solutions/fnol-intake",
-        "solutions/invoice-validation",
-        "solutions/policy-servicing",
-        "solutions/policy-validation",
-        "solutions/post-bind-review",
-        "solutions/workers-comp-intake"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/right-cross-pattern-3.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/right-cross-pattern-3.svg"
@@ -1604,13 +1546,7 @@
       "width": 400,
       "height": 400,
       "size_class": null,
-      "used_on": [
-        "home",
-        "platform",
-        "platform/agentic-process-automation",
-        "products",
-        "trust"
-      ],
+      "used_on": [],
       "dark_preview": true,
       "path": "patterns/right-cross-pattern-light.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/right-cross-pattern-light.svg"
@@ -1622,9 +1558,7 @@
       "width": 1,
       "height": 230,
       "size_class": null,
-      "used_on": [
-        "solutions"
-      ],
+      "used_on": [],
       "dark_preview": false,
       "path": "patterns/right-pattern-4.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/patterns/right-pattern-4.svg"

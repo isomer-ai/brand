@@ -3,8 +3,8 @@
     python3 scripts/build_illustrations.py [path/to/www-isomer]
 
 Copies every illustration, Isomer icon and background pattern from
-www-isomer/client/src/assets into illustrations/, records where each one is
-used on the site, and writes illustrations/index.json and illustrations/index.html.
+www-isomer/client/src/assets into illustrations/, records which isomer.ai pages
+use each one by crawling the live site's sitemap, and writes illustrations/index.json and illustrations/index.html.
 The page carries noindex and is not linked from the brand site, brand.json or llms.txt.
 """
 import datetime
@@ -15,6 +15,9 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,7 +25,7 @@ OUT = ROOT / "illustrations"
 PAGES = "https://isomer-ai.github.io/brand/illustrations/"
 WWW = Path(sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/repos/www-isomer")).resolve()
 ASSETS = WWW / "client" / "src" / "assets"
-SRC = WWW / "client" / "src"
+SITE = "https://isomer.ai"
 
 # Group: (source folder, published folder, title, description)
 GROUPS = [
@@ -68,21 +71,28 @@ def size_class(group, w):
     return "Small · 80"
 
 
-def used_on(group, stem):
-    """Site pages that reference the asset, from a grep of the site source."""
-    needle = f"{group}/{stem}.svg"
-    r = subprocess.run(["rg", "-l", "--fixed-strings", needle, str(SRC), "-g", "!assets/**"],
-                       capture_output=True, text=True)
-    pages = set()
-    for line in r.stdout.splitlines():
-        p = Path(line).relative_to(SRC).with_suffix("")
-        parts = [x for x in p.parts if x not in ("pages", "components", "data", "-components")]
-        name = "/".join(parts)
-        name = re.sub(r"/(hero|index)$", "", name)
-        if name in ("platform-apa", "platform/agentic-process-automation"):
-            name = "platform/agentic-process-automation"
-        pages.add(name or "home")
-    return sorted(pages)
+def site_usage():
+    """Map (group, stem) to the isomer.ai pages that show it, from a crawl of the live site.
+
+    Webflow serves uploaded assets as <hash>_brand-<group>-<stem>.svg, where group is
+    illustrations, icons or patterns.
+    """
+    def get(url):
+        req = urllib.request.Request(url, headers={"User-Agent": "isomer-brand-build"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", "replace")
+
+    urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", get(SITE + "/sitemap.xml"))
+    if not urls:
+        sys.exit(f"No pages in {SITE}/sitemap.xml")
+    with ThreadPoolExecutor(8) as pool:
+        pages = list(pool.map(get, urls))
+    usage = {}
+    for url, text in zip(urls, pages):
+        name = urllib.parse.urlparse(url).path.strip("/") or "home"
+        for group, stem in set(re.findall(r"_brand-(illustrations|icons|patterns)-([a-z0-9-]+)\.svg", text)):
+            usage.setdefault((group, stem), set()).add(name)
+    return {k: sorted(v) for k, v in usage.items()}, len(urls)
 
 
 def build():
@@ -91,6 +101,7 @@ def build():
     if OUT.exists():
         for sub in ("svg", "icons", "patterns"):
             shutil.rmtree(OUT / sub, ignore_errors=True)
+    usage, n_pages = site_usage()
     items = []
     for src, dst, _, _ in GROUPS:
         (OUT / dst).mkdir(parents=True, exist_ok=True)
@@ -106,7 +117,7 @@ def build():
             items.append({
                 "id": stem, "group": src, "title": title(stem),
                 "width": w, "height": h, "size_class": size_class(src, w),
-                "used_on": used_on(src, stem),
+                "used_on": usage.get((src, stem), []),
                 "dark_preview": stem.endswith("-light"),
                 "path": f"{dst}/{f.name}", "url": PAGES + f"{dst}/{f.name}",
             })
@@ -118,7 +129,7 @@ def build():
             "id": f.stem, "group": "illustrations",
             "title": html.unescape(m.group(1)) if (m := re.search(r"<title>(.*?)</title>", svg)) else title(f.stem),
             "width": w, "height": h, "size_class": size_class("illustrations", w),
-            "used_on": [], "new": True, "generated_by": "Claude (Anthropic AI)", "dark_preview": False,
+            "used_on": usage.get(("illustrations", f.stem), []), "new": True, "generated_by": "Claude (Anthropic AI)", "dark_preview": False,
             "path": f"new/{f.name}", "url": PAGES + f"new/{f.name}",
         })
     items.sort(key=lambda i: (i["group"] != "illustrations", [g[0] for g in GROUPS].index(i["group"]), i["id"]))
@@ -128,6 +139,7 @@ def build():
         "name": "Isomer illustrations",
         "base_url": PAGES,
         "source": {"repo": "www-isomer", "path": "client/src/assets", "commit": commit},
+        "usage": {"site": SITE, "pages_scanned": n_pages},
         "synced": datetime.date.today().isoformat(),
         "groups": [{"id": s, "title": t, "description": d, "folder": o} for s, o, t, d in GROUPS],
         "count": len(items),
@@ -135,7 +147,7 @@ def build():
     }
     (OUT / "index.json").write_text(json.dumps(manifest, indent=2) + "\n")
     (OUT / "index.html").write_text(page(manifest))
-    print(f"illustrations/: {len(items)} assets from www-isomer@{commit}")
+    print(f"illustrations/: {len(items)} assets from www-isomer@{commit}, usage from {n_pages} pages on {SITE}")
 
 
 def card(it):
@@ -146,12 +158,12 @@ def card(it):
     tags = [it["size_class"]] if it["size_class"] else []
     if it.get("new"):
         tags.extend(["New", "AI-generated", "Claude"])
-    elif not it["used_on"]:
+    if not it["used_on"]:
         tags.append("Unused")
     search = " ".join([it["id"], it["title"], used, *tags]).lower()
     return (
         f'<figure class="card{" on-dark" if it["dark_preview"] else ""}" data-group="{it["group"]}" '
-        f'data-size="{e(it["size_class"] or "")}" data-unused="{"1" if not it["used_on"] and not it.get("new") else "0"}" data-ai="{"1" if it.get("new") else "0"}" data-q="{e(search)}">'
+        f'data-size="{e(it["size_class"] or "")}" data-unused="{"1" if not it["used_on"] else "0"}" data-ai="{"1" if it.get("new") else "0"}" data-q="{e(search)}">'
         f'<a class="pv" href="{e(it["path"])}" aria-label="Open {e(it["title"])} SVG">'
         f'<img src="{e(it["path"])}" alt="{e(it["title"])}" width="{it["width"]}" height="{it["height"]}" loading="lazy"></a>'
         f'<figcaption><b>{e(it["title"])}</b><code>{e(it["id"])}.svg</code>'
@@ -251,7 +263,7 @@ footer{{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 48px;col
 <header class="wrap">
 <span class="flag">Unlisted · not linked from the brand site</span>
 <h1>Isomer illustrations</h1>
-<p>Every illustration, icon and background pattern on isomer.ai, as SVG: {n_ill} illustrations, plus icons and patterns. {n_new} more illustrations, marked Generated by Claude, were AI-generated by Claude in the same style; many of them are now used on isomer.ai. Each card shows where the asset is used on the site. Open an SVG to view it full size, or download it.</p>
+<p>Every illustration, icon and background pattern drawn for isomer.ai, as SVG: {n_ill} illustrations, plus icons and patterns. {n_new} more illustrations, marked Generated by Claude, were AI-generated by Claude in the same style; many of them are now used on isomer.ai. Each card shows which isomer.ai pages use it, from a crawl of the live site; Unused shows the rest. Open an SVG to view it full size, or download it.</p>
 <div class="links"><a href="index.json">index.json</a><a href="#illustrations">Illustrations</a><a href="#icons">Icons</a><a href="#patterns">Patterns</a></div>
 </header>
 <div class="bar"><div class="wrap">
