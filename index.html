@@ -9,7 +9,7 @@
 <link rel="alternate" type="application/json" href="brand.json" title="Isomer brand manifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --blue: #000441;
@@ -17,12 +17,13 @@
     --purple-light: #9188F5;
     --orange: #FFA574;
     --gray: #F8F6FF;
+    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
     --bg: #FFFFFF;
     --surface: #F8F6FF;
     --ink: #000441;
     --muted: #4D507A;
-    --line: #E4E1F7;
+    --line: #E6E3F8;
     --chip: #EEEBFF;
     --tile-light: #FFFFFF;
     --tile-dark: #000441;
@@ -65,7 +66,7 @@
   }
   a { color: var(--purple); }
   h1, h2, h3, .type .aa.display { font-family: "Fustat", system-ui, -apple-system, "Segoe UI", sans-serif; }
-  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+  code, pre { font-family: var(--mono); font-size: 0.85em; }
 
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
   @media (min-width: 720px) { .wrap { padding: 0 32px; } }
@@ -97,7 +98,7 @@
   .hero .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 14px;
+    padding: 10px 16px; border-radius: 4px; font-weight: 600; font-size: 14px;
     text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--surface);
   }
   .btn.primary { background: var(--purple); border-color: var(--purple); color: #fff; }
@@ -108,18 +109,18 @@
 
   /* Colors */
   .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
-  .swatch { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); cursor: pointer; text-align: left; padding: 0; font: inherit; color: inherit; }
+  .swatch { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); cursor: pointer; text-align: left; padding: 0; font: inherit; color: inherit; }
   .swatch .chip { height: 96px; }
   .swatch .meta { padding: 12px 14px; font-size: 13px; color: var(--muted); }
   .swatch .meta b { display: block; color: var(--ink); font-size: 15px; }
-  .swatch .meta .hex { font-family: ui-monospace, Menlo, monospace; color: var(--ink); }
+  .swatch .meta .hex { font-family: var(--mono); color: var(--ink); }
   .tints { margin-top: 20px; display: grid; gap: 10px; }
-  .tint-row { display: flex; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
-  .tint-row button { flex: 1; min-width: 0; height: 56px; border: 0; cursor: pointer; font: 600 11px ui-monospace, Menlo, monospace; display: flex; align-items: flex-end; padding: 8px; }
+  .tint-row { display: flex; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+  .tint-row button { flex: 1; min-width: 0; height: 56px; border: 0; cursor: pointer; font: 500 11px var(--mono); display: flex; align-items: flex-end; padding: 8px; }
 
   /* Type */
-  .type { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px; margin-top: 16px; }
-  .type .role { display: block; font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .type { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 28px; margin-top: 16px; }
+  .type .role { display: block; font: 500 12px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
   @media (min-width: 720px) { .type { grid-template-columns: 200px 1fr; } }
   .type .aa { font-size: 120px; line-height: 1; font-weight: 500; color: var(--purple); }
   .type .glyphs { font-size: 20px; word-break: break-all; }
@@ -127,37 +128,44 @@
 
   /* Logos */
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-  .filters .group { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px; flex-wrap: wrap; }
-  .filters button { border: 0; background: transparent; color: var(--muted); font: 600 13px "Inter", sans-serif; padding: 6px 10px; border-radius: 7px; cursor: pointer; }
-  .filters button[aria-pressed="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 2px rgba(0,4,65,.12); }
+  .filters .group { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px; flex-wrap: wrap; }
+  .filters button { border: 1px solid transparent; background: transparent; color: var(--muted); font: 600 13px "Inter", sans-serif; padding: 5px 9px; border-radius: 4px; cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--bg); color: var(--ink); border-color: var(--line); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
-  .card { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface); display: flex; flex-direction: column; }
+  .card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); display: flex; flex-direction: column; }
   .card .preview { height: 160px; display: flex; align-items: center; justify-content: center; padding: 24px; }
   .card .preview.light { background: var(--tile-light); }
   .card .preview.dark { background: var(--tile-dark); }
   .card .preview img { max-width: 100%; max-height: 100%; }
   .card .body { padding: 12px 14px 14px; border-top: 1px solid var(--line); }
-  .card .id { font: 12px ui-monospace, Menlo, monospace; word-break: break-all; margin-bottom: 10px; }
+  .card .id { font: 12px var(--mono); word-break: break-all; margin-bottom: 10px; }
   .card .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
-  .tag { background: var(--chip); color: var(--muted); border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 600; }
+  .tag { background: var(--chip); color: var(--muted); border-radius: 4px; padding: 2px 7px; font: 500 11px var(--mono); }
   .dl { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; }
   .dl span { color: var(--muted); width: 38px; }
-  .dl a { text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; font-weight: 600; background: var(--bg); }
+  .dl a { text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 2px 7px; font-weight: 600; background: var(--bg); }
   .dl + .dl { margin-top: 6px; }
 
   /* Guideline + agents */
   .two { display: grid; gap: 20px; grid-template-columns: 1fr; }
   @media (min-width: 860px) { .two { grid-template-columns: 1fr 1fr; } }
-  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; min-width: 0; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px; min-width: 0; }
   .panel h3 { margin: 0 0 8px; font-size: 18px; }
   .panel p { color: var(--muted); margin: 0 0 14px; }
-  pre { background: var(--blue); color: #E9E7FF; padding: 16px; border-radius: 10px; overflow-x: auto; margin: 0 0 12px; line-height: 1.5; }
+  pre { background: var(--blue); color: #E9E7FF; padding: 16px; border-radius: 8px; overflow-x: auto; margin: 0 0 12px; line-height: 1.5; }
   .files { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-  .files a { font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+  .files a { font-family: var(--mono); font-size: 13px; }
+  .rules { margin: 0; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; }
+  .rules li::marker { color: var(--purple); }
+  .ui-swatches { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .ui-swatches button { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink); padding: 6px; cursor: pointer; text-align: left; font: 12px "Inter", sans-serif; }
+  .ui-swatches i { flex: none; width: 28px; height: 28px; border-radius: 4px; border: 1px solid var(--line); }
+  .ui-swatches span { display: block; font: 11px var(--mono); color: var(--muted); }
+  .sub { font-size: 15px; margin: 28px 0 0; }
 
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 13px; }
 
-  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--blue); color: #fff; padding: 8px 14px; border-radius: 8px; font-size: 13px; opacity: 0; transition: .2s; pointer-events: none; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--blue); color: #fff; padding: 8px 14px; border-radius: 4px; font-size: 13px; opacity: 0; transition: .2s; pointer-events: none; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 </style>
 </head>
@@ -171,6 +179,7 @@
     <nav>
       <a href="#colors">Colors</a>
       <a href="#type" class="opt">Type</a>
+      <a href="#shape" class="opt">Shape</a>
       <a href="#logos">Logos</a>
       <a href="#agents">For agents</a>
       <a href="https://github.com/isomer-ai/brand" class="opt">GitHub</a>
@@ -194,11 +203,14 @@
     <p class="lede">Isomer Blue carries the brand, Accent Purple highlights, and Secondary Orange is used sparingly. Click any swatch to copy its hex value.</p>
     <div class="swatches" id="swatches"></div>
     <div class="tints" id="tints"></div>
+    <h3 class="sub">Web UI colors</h3>
+    <p class="lede">Screen-only colors from isomer.ai for text, lines and dark sections. They aren't part of the print palette.</p>
+    <div class="ui-swatches" id="ui-swatches"></div>
   </section>
 
   <section id="type">
     <h2>Typography</h2>
-    <p class="lede">Titles and headlines in <a href="https://fonts.google.com/specimen/Fustat">Fustat</a>; body text in <a href="https://fonts.google.com/specimen/Inter">Inter</a>. Both are free from Google Fonts.</p>
+    <p class="lede">Titles and headlines in <a href="https://fonts.google.com/specimen/Fustat">Fustat</a>; body text in <a href="https://fonts.google.com/specimen/Inter">Inter</a>; labels and metadata in <a href="https://fonts.google.com/specimen/IBM+Plex+Mono">IBM Plex Mono</a>. All three are free from Google Fonts.</p>
     <div class="type">
       <div class="aa display">Aa</div>
       <div>
@@ -225,6 +237,32 @@
           <span style="font-weight:600">SemiBold</span>
           <span style="font-weight:700">Bold</span>
         </div>
+      </div>
+    </div>
+    <div class="type">
+      <div class="aa" style="font-family:var(--mono)">Aa</div>
+      <div>
+        <span class="role">Labels · IBM Plex Mono</span>
+        <div class="glyphs" style="font-family:var(--mono)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 (!@#$%^&amp;*:;?,.)</div>
+        <div class="weights" style="font-family:var(--mono)">
+          <span style="font-weight:400">Regular</span>
+          <span style="font-weight:500">Medium</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shape">
+    <h2>Shape and labels</h2>
+    <p class="lede">Isomer is drawn with near-square corners and flat surfaces. The look comes from type, color and thin lines, not from soft shapes.</p>
+    <div class="two">
+      <div class="panel">
+        <h3>Corners</h3>
+        <ul class="rules" id="shape-rules"></ul>
+      </div>
+      <div class="panel">
+        <h3>Labels</h3>
+        <ul class="rules" id="label-rules"></ul>
       </div>
     </div>
   </section>
@@ -331,6 +369,15 @@
     }
     tints.append(row);
   }
+  const ui = document.getElementById("ui-swatches");
+  for (const c of brand.ui.colors) {
+    const b = el("button", { type: "button", title: `${c.use} · copy ${c.hex}` },
+      el("i", { style: `background:${c.hex}` }), el("div", {}, c.name, el("span", {}, c.hex)));
+    b.onclick = () => copy(c.hex);
+    ui.append(b);
+  }
+  for (const [id, rules] of [["shape-rules", brand.ui.shape.rules], ["label-rules", brand.ui.labels.rules]])
+    document.getElementById(id).append(...rules.map(r => el("li", {}, r)));
 
   const state = { layout: "all", style: "all", use_on: "all" };
   const groups = {

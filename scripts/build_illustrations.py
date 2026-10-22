@@ -110,7 +110,7 @@ def build():
                 "dark_preview": stem.endswith("-light"),
                 "path": f"{dst}/{f.name}", "url": PAGES + f"{dst}/{f.name}",
             })
-    # Drawn in this repo by scripts/draw_illustrations.py; not on isomer.ai yet.
+    # AI-generated in the isomer.ai style, most by scripts/draw_illustrations.py. Many are now on isomer.ai.
     for f in sorted((OUT / "new").glob("*.svg")):
         svg = f.read_text()
         w, h = view_box(svg)
@@ -202,20 +202,20 @@ code{{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}}
 .wrap{{max-width:1240px;margin:0 auto;padding:0 16px}}
 @media (min-width:720px){{.wrap{{padding:0 32px}}}}
 header{{padding:48px 0 24px}}
-.flag{{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px}}
+.flag{{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:4px 10px}}
 h1{{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:16px 0 12px;font-weight:700}}
 header p{{max-width:720px;color:var(--muted);font-size:17px;margin:0}}
 header .links{{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;font-weight:600}}
 .bar{{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}}
 .bar .wrap{{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}}
-.bar input{{flex:1 1 220px;min-width:0;font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}}
+.bar input{{flex:1 1 220px;min-width:0;font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)}}
 .chips{{display:flex;flex-wrap:wrap;gap:4px}}
-.chips button{{font:600 13px var(--isomer-font-body);border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 11px;cursor:pointer}}
+.chips button{{font:600 13px var(--isomer-font-body);border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:4px;padding:6px 11px;cursor:pointer}}
 .chips button[aria-pressed=true]{{background:var(--ink);border-color:var(--ink);color:#fff}}
 .pvw{{display:flex;align-items:center;gap:8px}}
 .pvw>span{{font-size:13px;color:var(--muted)}}
-.pvs{{display:inline-flex;padding:3px;gap:2px;border:1px solid var(--line);background:var(--surface);border-radius:999px}}
-.pvs button{{font:600 13px var(--isomer-font-body);border:0;background:none;color:var(--muted);border-radius:999px;padding:5px 12px;cursor:pointer}}
+.pvs{{display:inline-flex;padding:3px;gap:2px;border:1px solid var(--line);background:var(--surface);border-radius:4px}}
+.pvs button{{font:600 13px var(--isomer-font-body);border:0;background:none;color:var(--muted);border-radius:4px;padding:5px 12px;cursor:pointer}}
 .pvs button[aria-checked=true]{{background:var(--ink);color:#fff}}
 .pvs button:focus-visible{{outline:2px solid var(--purple);outline-offset:1px}}
 .grp{{padding:36px 0 8px}}
@@ -224,7 +224,7 @@ header .links{{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-siz
 .grp-h p{{margin:0;color:var(--muted);font-size:14px}}
 .grid{{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
 
-.card{{margin:0;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}}
+.card{{margin:0;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}}
 .pv{{flex:none;display:flex;align-items:center;justify-content:center;height:200px;background:var(--pv);border-bottom:1px solid var(--line);padding:18px}}
 .icons .pv{{height:120px}}
 .card.on-dark .pv{{background:var(--isomer-blue)}}
@@ -238,11 +238,11 @@ figcaption code{{color:var(--muted);word-break:break-all}}
 .used{{color:var(--ink)}}.used.none{{color:var(--isomer-blue-60);font-style:italic}}
 .acts{{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:auto;padding-top:8px;font-weight:600;white-space:nowrap}}
 .acts a{{text-decoration:none}}
-.ai-tag{{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);border:1px solid var(--purple);border-radius:999px;padding:2px 8px;margin-top:6px}}
+.ai-tag{{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);border:1px solid var(--purple);border-radius:4px;padding:2px 8px;margin-top:6px}}
 .acts button{{font:inherit;font-weight:600;color:var(--purple);background:none;border:0;padding:0;cursor:pointer}}
 .empty{{display:none;padding:48px 0;color:var(--muted)}}
 footer{{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 48px;color:var(--muted);font-size:13px}}
-.toast{{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-size:13px;padding:8px 14px;border-radius:8px;opacity:0;transition:.2s;pointer-events:none}}
+.toast{{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-size:13px;padding:8px 14px;border-radius:4px;opacity:0;transition:.2s;pointer-events:none}}
 .toast.on{{opacity:1;transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){{.toast{{transition:none}}}}
 </style>
@@ -251,7 +251,7 @@ footer{{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 48px;col
 <header class="wrap">
 <span class="flag">Unlisted · not linked from the brand site</span>
 <h1>Isomer illustrations</h1>
-<p>Every illustration, icon and background pattern on isomer.ai, as SVG: {n_ill} illustrations, plus icons and patterns. {n_new} more illustrations, marked Generated by Claude, were AI-generated by Claude in the same style and are not on isomer.ai. Each card shows where the asset is used on the site. Open an SVG to view it full size, or download it.</p>
+<p>Every illustration, icon and background pattern on isomer.ai, as SVG: {n_ill} illustrations, plus icons and patterns. {n_new} more illustrations, marked Generated by Claude, were AI-generated by Claude in the same style; many of them are now used on isomer.ai. Each card shows where the asset is used on the site. Open an SVG to view it full size, or download it.</p>
 <div class="links"><a href="index.json">index.json</a><a href="#illustrations">Illustrations</a><a href="#icons">Icons</a><a href="#patterns">Patterns</a></div>
 </header>
 <div class="bar"><div class="wrap">

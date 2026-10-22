@@ -1,5 +1,5 @@
 /* Isomer brand tokens. Source of truth: brand.json / guidelines/isomer-design-guideline.pdf */
-@import url("https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap");
 
 :root {
   /* Core palette */
@@ -23,8 +23,23 @@
   --isomer-purple-60: #ADA7F3;
   --isomer-purple-45: #C2BDF6;
 
+  /* Web UI colors (screen only, from isomer.ai; not in the print palette) */
+  --isomer-purple-ink: #5B50D6;     /* purple text and links on light backgrounds */
+  --isomer-line: #E6E3F8;           /* borders and dividers */
+  --isomer-night: #04072B;          /* dark page background */
+  --isomer-night-surface: #0B0F3D;  /* cards and panels on dark */
+  --isomer-night-line: #1F2458;     /* borders on dark */
+  --isomer-night-ink: #F2F0FF;      /* text on dark */
+  --isomer-night-muted: #A9ABC8;    /* secondary text on dark */
+
+  /* Shape: square-ish corners, no pills, no shadows */
+  --isomer-radius-sm: 4px;  /* default: buttons, chips, tags, inputs */
+  --isomer-radius: 8px;     /* maximum: cards and large panels */
+  --isomer-shadow: none;    /* separate with a 1px --isomer-line border instead */
+
   /* Typography */
   --isomer-font-display: "Fustat", system-ui, -apple-system, "Segoe UI", sans-serif; /* titles and headlines */
   --isomer-font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;   /* body text */
+  --isomer-font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;  /* labels, metadata, code */
   --isomer-font: var(--isomer-font-body);
 }

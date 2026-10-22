@@ -6,7 +6,7 @@
     "path": "client/src/assets",
     "commit": "b4e003d"
   },
-  "synced": "2026-10-07",
+  "synced": "2026-10-22",
   "groups": [
     {
       "id": "illustrations",
@@ -27,7 +27,7 @@
       "folder": "patterns"
     }
   ],
-  "count": 105,
+  "count": 108,
   "items": [
     {
       "id": "40-percentage-of-adjuser-time",
@@ -268,6 +268,20 @@
       "dark_preview": false,
       "path": "new/catastrophe-surge.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/new/catastrophe-surge.svg"
+    },
+    {
+      "id": "cited-signal",
+      "group": "illustrations",
+      "title": "A signal cited to its page",
+      "width": 160,
+      "height": 160,
+      "size_class": "Card \u00b7 160",
+      "used_on": [],
+      "new": true,
+      "generated_by": "Claude (Anthropic AI)",
+      "dark_preview": false,
+      "path": "new/cited-signal.svg",
+      "url": "https://isomer-ai.github.io/brand/illustrations/new/cited-signal.svg"
     },
     {
       "id": "claim-graph",
@@ -1258,6 +1272,20 @@
       "url": "https://isomer-ai.github.io/brand/illustrations/svg/solutions-signals-cases.svg"
     },
     {
+      "id": "sovereign-deployment",
+      "group": "illustrations",
+      "title": "Deployed in your own cloud tenant",
+      "width": 160,
+      "height": 160,
+      "size_class": "Card \u00b7 160",
+      "used_on": [],
+      "new": true,
+      "generated_by": "Claude (Anthropic AI)",
+      "dark_preview": false,
+      "path": "new/sovereign-deployment.svg",
+      "url": "https://isomer-ai.github.io/brand/illustrations/new/sovereign-deployment.svg"
+    },
+    {
       "id": "subrogation-recovery",
       "group": "illustrations",
       "title": "Subrogation recovery",
@@ -1284,6 +1312,20 @@
       "dark_preview": false,
       "path": "new/time-limited-demand.svg",
       "url": "https://isomer-ai.github.io/brand/illustrations/new/time-limited-demand.svg"
+    },
+    {
+      "id": "two-day-workshop",
+      "group": "illustrations",
+      "title": "The 2-day workshop",
+      "width": 160,
+      "height": 160,
+      "size_class": "Card \u00b7 160",
+      "used_on": [],
+      "new": true,
+      "generated_by": "Claude (Anthropic AI)",
+      "dark_preview": false,
+      "path": "new/two-day-workshop.svg",
+      "url": "https://isomer-ai.github.io/brand/illustrations/new/two-day-workshop.svg"
     },
     {
       "id": "vendor-ai-responsibility",

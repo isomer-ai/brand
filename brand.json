@@ -3,6 +3,7 @@
   "legal_name": "Isomer AI, Inc.",
   "website": "https://isomer.ai",
   "tagline": "Built for insurance.",
+  "description": "Claims risk detection for commercial insurance.",
   "base_url": "https://isomer-ai.github.io/brand/",
   "raw_base_url": "https://raw.githubusercontent.com/isomer-ai/brand/main/",
   "colors": [
@@ -131,7 +132,7 @@
     }
   },
   "typography": {
-    "rule": "Titles and headlines in Fustat; body text in Inter.",
+    "rule": "Titles and headlines in Fustat; body text in Inter; labels and metadata in IBM Plex Mono.",
     "titles": {
       "family": "Fustat",
       "use": "Titles, headlines and display numbers",
@@ -148,7 +149,80 @@
       "css_import": "https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap",
       "fallback": "system-ui, -apple-system, 'Segoe UI', sans-serif"
     },
-    "css_import": "https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&display=swap"
+    "labels": {
+      "family": "IBM Plex Mono",
+      "use": "Labels, step numbers, metadata, footer titles and code",
+      "source": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+      "css_import": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap",
+      "fallback": "ui-monospace, 'SF Mono', Menlo, monospace"
+    },
+    "css_import": "https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+  },
+  "ui": {
+    "colors": [
+      {
+        "name": "Purple Ink",
+        "token": "purple-ink",
+        "hex": "#5B50D6",
+        "use": "Purple text and links on light backgrounds"
+      },
+      {
+        "name": "Line",
+        "token": "line",
+        "hex": "#E6E3F8",
+        "use": "Borders and dividers on light backgrounds"
+      },
+      {
+        "name": "Night",
+        "token": "night",
+        "hex": "#04072B",
+        "use": "Dark page background"
+      },
+      {
+        "name": "Night Surface",
+        "token": "night-surface",
+        "hex": "#0B0F3D",
+        "use": "Cards and panels on dark"
+      },
+      {
+        "name": "Night Line",
+        "token": "night-line",
+        "hex": "#1F2458",
+        "use": "Borders on dark"
+      },
+      {
+        "name": "Night Ink",
+        "token": "night-ink",
+        "hex": "#F2F0FF",
+        "use": "Text on dark"
+      },
+      {
+        "name": "Night Muted",
+        "token": "night-muted",
+        "hex": "#A9ABC8",
+        "use": "Secondary text on dark"
+      }
+    ],
+    "shape": {
+      "radius_sm": "4px",
+      "radius": "8px",
+      "shadow": "none",
+      "rules": [
+        "Use a 4px radius by default: buttons, chips, tags, inputs and small tiles.",
+        "Use 8px for cards and large panels. Never go above 8px.",
+        "No pills: no fully rounded buttons, chips, tags, toggles or segmented controls.",
+        "Use 50% only for small dots, status marks, checkmarks and numbered step markers.",
+        "No drop shadows. Separate surfaces with a 1px line border."
+      ]
+    },
+    "labels": {
+      "rules": [
+        "Use eyebrows sparingly. Most headlines stand on their own, with no label above them.",
+        "When an eyebrow earns its place, such as the provenance line on a case study, set it at 12-13px, uppercase, with 0.08-0.1em tracking, in Blue 70 or Purple 80 on dark, led by a short 2px purple rule.",
+        "Set labels, step numbers and metadata in IBM Plex Mono."
+      ]
+    }
   },
   "logo_defaults": {
     "light_background": "isomer-logo-horiz-color-white-bg",

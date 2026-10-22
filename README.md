@@ -59,15 +59,39 @@ Tints:
 
 Adobe swatch files (`.ase`) and Illustrator palettes are in [`colors/`](colors/).
 
+Web UI colors are screen-only colors from isomer.ai. They aren't part of the print palette.
+
+| Name | Hex | Token | Use |
+| --- | --- | --- | --- |
+| Purple Ink | `#5B50D6` | `--isomer-purple-ink` | Purple text and links on light backgrounds |
+| Line | `#E6E3F8` | `--isomer-line` | Borders and dividers on light backgrounds |
+| Night | `#04072B` | `--isomer-night` | Dark page background |
+| Night Surface | `#0B0F3D` | `--isomer-night-surface` | Cards and panels on dark |
+| Night Line | `#1F2458` | `--isomer-night-line` | Borders on dark |
+| Night Ink | `#F2F0FF` | `--isomer-night-ink` | Text on dark |
+| Night Muted | `#A9ABC8` | `--isomer-night-muted` | Secondary text on dark |
+
 ## Typography
 
-Titles and headlines are set in [Fustat](https://fonts.google.com/specimen/Fustat). Body text, UI, tables and captions are set in [Inter](https://fonts.google.com/specimen/Inter). Both are free from Google Fonts.
+Titles and headlines are set in [Fustat](https://fonts.google.com/specimen/Fustat). Body text, UI, tables and captions are set in [Inter](https://fonts.google.com/specimen/Inter). Labels, step numbers, metadata and code are set in [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono). All three are free from Google Fonts.
 
 ```html
-<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Inter:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 ```
 
-In CSS, use `--isomer-font-display` for titles and `--isomer-font-body` for text, both in [`tokens.css`](tokens.css).
+In CSS, use `--isomer-font-display` for titles, `--isomer-font-body` for text and `--isomer-font-mono` for labels, all in [`tokens.css`](tokens.css).
+
+## Shape and Labels
+
+Isomer is drawn with near-square corners and flat surfaces. The look comes from type, color and thin lines, not from soft shapes.
+
+- Use a 4px radius (`--isomer-radius-sm`) by default: buttons, chips, tags, inputs and small tiles.
+- Use 8px (`--isomer-radius`) for cards and large panels. Never go above 8px.
+- No pills: no fully rounded buttons, chips, tags, toggles or segmented controls.
+- Use `50%` only for small dots, status marks, checkmarks and numbered step markers.
+- No drop shadows. Separate surfaces with a 1px `--isomer-line` border.
+- Use eyebrows sparingly. Most headlines stand on their own, with no label above them.
+- When an eyebrow earns its place, such as the provenance line on a case study, set it at 12–13px, uppercase, with 0.08–0.1em tracking, in Blue 70 (Purple 80 on dark), led by a short 2px purple rule.
 
 ## Clear Space
 
